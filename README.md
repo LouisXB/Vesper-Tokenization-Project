@@ -1,8 +1,8 @@
 # Vesper · Hardware-backed tokenization on a private Ethereum network
 
-I built the Vesper application to visually follow a token transfer from a browser click to a confirmed block and answer a security question along the way. **If a private key never leaves an HSM, who can still use it to move tokens?**
+I built the Vesper application and created the Bruno (LXB) token to follow a token mint, transfer and burn from a browser click to a confirmed block on the blockchain.
 
-I ran four Hyperledger Besu validators on Amazon Linux EC2s, generated seven blockchain key pairs in AWS CloudHSM and deployed Bruno (LXB), a Solidity ERC-20 token. I built a local console to review transactions, authorize signing and reconcile balances across three test wallets.
+In my personal lab, I deployed four Hyperledger Besu validators on Amazon Linux EC2s, deployed a Private CA for trust, created security group for network access and security, generated seven blockchain key pairs in AWS CloudHSM and deployed Bruno (LXB), a Solidity ERC-20 token. I built the local Vesper UI console to review transactions, authorize signing and reconcile balances across three test wallets.
 
 [Watch the full demo (4:39)](Vesper-Full-Demo.mp4) · [Read the contract](Bruno.sol) · [Inspect the offline replay](reconcile.mjs)
 
