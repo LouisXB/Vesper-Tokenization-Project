@@ -4,7 +4,7 @@ I built the Vesper application and created the Bruno (LXB) token to follow a tok
 
 In my personal lab, I deployed four Hyperledger Besu validators on Amazon Linux EC2s, deployed a Private CA for trust, created security group for network access and security, generated seven blockchain key pairs in AWS CloudHSM and deployed Bruno (LXB), a Solidity ERC-20 token. I built the local Vesper UI console to review transactions, authorize signing and reconcile balances across three test wallets.
 
-[Watch the full demo (4:39)](Vesper-Full-Demo.mp4) (Required Download) · [Read the contract](Bruno.sol) · [Inspect the offline replay](reconcile.mjs)
+[Watch the full demo (4:39)](Vesper-Full-Demo.mp4) (Download Required) · [Read the contract](Bruno.sol) · [Inspect the offline replay](reconcile.mjs)
 
 > [!NOTE]
 > **Decommissioning notice**  
