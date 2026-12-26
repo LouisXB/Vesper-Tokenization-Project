@@ -2,7 +2,7 @@
 
 I built a local console to answer two questions. Can I keep the private keys for both wallets and validators inside AWS CloudHSM? And after signing a transaction, can I account for every token across three wallets?
 
-![Vesper at block 1499 showing one million LXB split across three wallets](docs/dashboard.png)
+Vesper at block 1499 showing one million LXB split across three wallets can be found at docs/dashboard.png
 
 At block 1,499 the issuer held 500,000 LXB. Alice and Bob each held 250,000. Getting to that snapshot took **two mints, two transfers and one burn** in this demonstration.
 
@@ -24,7 +24,7 @@ flowchart TD
 
 The three wallet keys authorize account actions. The four validator keys serve the network. Both groups use secp256k1. The wallet signing path uses ECDSA. A validator signature cannot substitute for the issuer’s authorization to mint.
 
-![Two excerpts from the network checks showing three peers per node and advancing blocks](docs/audit.png)
+Two excerpts from the network checks showing three peers per node and advancing blocks can be found at docs/audit.png
 
 I checked each node’s identity against its enrolled key and looked for default local key files. All four reported three peers. A separate check observed the block height move from 998 to 999. These checks show connectivity and progress during the observation. They do not establish failover readiness.
 
