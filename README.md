@@ -50,6 +50,8 @@ The full journal extends beyond the screenshot. Across 19 confirmed token calls,
 
 ## My role and use of AI
 
-I chose the custody requirements, provisioned the AWS lab and validated node behavior and token balances. I used ChatGPT and Codex to draft code, troubleshoot integration issues and prepare documentation. I checked the results against node output and transaction records.
+I chose the custody requirements, manually provisioned the AWS lab resources and validated node behavior and token balances. I used ChatGPT and Codex to draft code, troubleshoot integration issues and prepare documentation. I checked the results against node output and transaction records.
 
 This personal lab shares the contract, cropped evidence and offline replay. Infrastructure automation, signing services, credentials and the original transaction journal remain private.
+
+NOTE: All resources have been officially decommissioned and deleted prior to uploading this project. 
