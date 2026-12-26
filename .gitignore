@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/Bruno.sol
+!/reconcile.mjs
+!/docs/
+!/docs/dashboard.png
+!/docs/audit.png
